@@ -1,0 +1,8 @@
+{
+  "filename": "BSgenome.Celegans.UCSC.ce6_1.4.0.tar.gz",
+  "maintainer": "Bioconductor Package Maintainer <maintainer@bioconductor.org>",
+  "package": "BSgenome.Celegans.UCSC.ce6",
+  "source_ver": "src/contrib/BSgenome.Celegans.UCSC.ce6_1.4.0.tar.gz",
+  "url": "https://bioconductor.org/packages/devel/data/annotation/src/contrib/BSgenome.Celegans.UCSC.ce6_1.4.0.tar.gz",
+  "version": "1.4.0"
+}
